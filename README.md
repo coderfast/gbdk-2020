@@ -77,6 +77,9 @@ The sources in this repo are only needed if you want to re-compile GBDK-2020 you
 ## Origin
 Over the years people have been complaining about all the GBDK issues caused by a very old version of SDCC (the compiler). This is a proper attempt of updating it while also keeping all the old functionality working, like support for banked code and data and so on.
 
+## GBDK-2.0b13 Copyright © 1998 by Michael Hope, Pascal Felber
+https://gbdk.sourceforge.net/doc/html/book01.html
+
 The last version in the OLD repo is [2.96](https://sourceforge.net/projects/gbdk/files/gbdk/2.96/) although releases are available until 2.95-3. Version [2.96](https://sourceforge.net/projects/gbdk/files/gbdk/2.96/) is the starting point of this repo.
 
 
